@@ -372,9 +372,13 @@ function renderSerie(id){
 
 // Mosaico justificado: filas de igual altura que llenan el ancho, sin recortar.
 function acomodar(m){
-  const W = m.clientWidth; if (!W) return;
-  const gap = parseFloat(getComputedStyle(m).columnGap) || 0, alto = W < 600 ? 170 : W < 1000 ? 260 : 340;
-  let fila = [], suma = 0;
+  // Ancho redondeado hacia abajo (y 1px de margen): Safari en iPhone usa anchos con decimales y,
+  // si la fila suma una fracción de más, manda la última foto a la línea siguiente.
+  const W = Math.floor(m.getBoundingClientRect().width) - 1; if (W <= 0) return;
+  const gap = parseFloat(getComputedStyle(m).columnGap) || 0, movil = W < 600;
+  // En celular las filas son más altas: una horizontal ocupa todo el ancho y las verticales van de a dos.
+  const alto = movil ? W * 0.75 : W < 1000 ? 260 : 340;
+  const hDe = (n, suma) => (W - gap * (n - 1)) / suma;
   const poner = (fila, h, justo) => {
     let usado = 0;
     fila.forEach((b,j) => {
@@ -383,12 +387,23 @@ function acomodar(m){
       usado += w; b.style.width = w + "px"; b.style.height = Math.round(h) + "px";
     });
   };
+  let fila = [], suma = 0;
   for (const b of m.querySelectorAll("button[data-r]")) {
-    fila.push(b); suma += +b.dataset.r;
-    const h = (W - gap * (fila.length - 1)) / suma;
-    if (h <= alto) { poner(fila, h, true); fila = []; suma = 0; }
+    const r = +b.dataset.r;
+    fila.push(b); suma += r;
+    let h = hDe(fila.length, suma);
+    if (h > alto) continue;
+    if (movil && fila.length > 1) {
+      // Si la fila sin esta foto queda más cerca del alto ideal, se cierra antes y la foto abre la fila siguiente.
+      const hP = hDe(fila.length - 1, suma - r);
+      if (hP <= alto * 1.5 && Math.abs(hP - alto) < Math.abs(h - alto)) {
+        fila.pop(); poner(fila, hP, true); fila = [b]; suma = r; h = hDe(1, r);
+        if (h > alto) continue;
+      }
+    }
+    poner(fila, h, true); fila = []; suma = 0;
   }
-  if (fila.length) poner(fila, alto, false);
+  if (fila.length) { const h = hDe(fila.length, suma); if (movil && h <= alto * 1.5) poner(fila, h, true); else poner(fila, alto, false); }
 }
 const roMosaico = new ResizeObserver(es => es.forEach(e => acomodar(e.target))); roMosaico.observe($("mosaico")); roMosaico.observe($("galeria"));
 
