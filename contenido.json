@@ -11,17 +11,24 @@
   "telefono": "",
   "series": [
     {
-      "id": "festival-marti-unlp",
-      "titulo": "Festival Martí UNLP",
-      "anio": "2026",
-      "texto": "Festival realizado por Martí en la Facultad de bellas artes.",
-      "mostrar": true
-    },
-    {
       "id": "marttein-en-ciudad-de-gatos",
       "titulo": "Marttein En Ciudad de Gatos",
       "anio": "2026",
       "texto": "",
+      "mostrar": true
+    },
+    {
+      "id": "huntr-en-el-maquinal",
+      "titulo": "Huntr  en El Maquinal",
+      "anio": "2026",
+      "texto": "Huntr presenta EMINENCIA/INFLUENCIA en El Maquinal",
+      "mostrar": true
+    },
+    {
+      "id": "festival-marti-unlp",
+      "titulo": "Festival Martí UNLP",
+      "anio": "2026",
+      "texto": "Festival realizado por Martí en la Facultad de bellas artes.",
       "mostrar": true
     }
   ],
@@ -521,6 +528,162 @@
       "mostrar": true,
       "w": 2400,
       "h": 1600
+    },
+    {
+      "imagen": "fotos/1796771497867-dsc03867.jpg",
+      "miniatura": "fotos/mini/1796771497867-dsc03867.jpg",
+      "titulo": "Eminencia.",
+      "serie": "huntr-en-el-maquinal",
+      "general": true,
+      "lugar": "El Maquinal",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2048,
+      "h": 1365
+    },
+    {
+      "imagen": "fotos/1796771497650-dsc03832.jpg",
+      "miniatura": "fotos/mini/1796771497650-dsc03832.jpg",
+      "titulo": "",
+      "serie": "huntr-en-el-maquinal",
+      "general": true,
+      "lugar": "El Maquinal",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2048,
+      "h": 1365
+    },
+    {
+      "imagen": "fotos/1796771498650-dsc04061.jpg",
+      "miniatura": "fotos/mini/1796771498650-dsc04061.jpg",
+      "titulo": "",
+      "serie": "huntr-en-el-maquinal",
+      "general": true,
+      "lugar": "",
+      "anio": "",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2048,
+      "h": 1365
+    },
+    {
+      "imagen": "fotos/1796771498867-dsc04077.jpg",
+      "miniatura": "fotos/mini/1796771498867-dsc04077.jpg",
+      "titulo": "",
+      "serie": "huntr-en-el-maquinal",
+      "general": false,
+      "lugar": "El Maquinal",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2048,
+      "h": 1365
+    },
+    {
+      "imagen": "fotos/1796771498450-dsc04043.jpg",
+      "miniatura": "fotos/mini/1796771498450-dsc04043.jpg",
+      "titulo": "",
+      "serie": "huntr-en-el-maquinal",
+      "general": false,
+      "lugar": "",
+      "anio": "",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2048,
+      "h": 1365
+    },
+    {
+      "imagen": "fotos/1796771499083-dsc04079.jpg",
+      "miniatura": "fotos/mini/1796771499083-dsc04079.jpg",
+      "titulo": "",
+      "serie": "huntr-en-el-maquinal",
+      "general": false,
+      "lugar": "El Maquinal",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2048,
+      "h": 1365
+    },
+    {
+      "imagen": "fotos/1796771494800-dsc03766.jpg",
+      "miniatura": "fotos/mini/1796771494800-dsc03766.jpg",
+      "titulo": "",
+      "serie": "huntr-en-el-maquinal",
+      "general": false,
+      "lugar": "El Maquinal",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 1365,
+      "h": 2048
+    },
+    {
+      "imagen": "fotos/1796771495000-dsc03778.jpg",
+      "miniatura": "fotos/mini/1796771495000-dsc03778.jpg",
+      "titulo": "",
+      "serie": "huntr-en-el-maquinal",
+      "general": false,
+      "lugar": "El Maquinal",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2048,
+      "h": 1365
+    },
+    {
+      "imagen": "fotos/1796771497233-dsc03815.jpg",
+      "miniatura": "fotos/mini/1796771497233-dsc03815.jpg",
+      "titulo": "",
+      "serie": "huntr-en-el-maquinal",
+      "general": false,
+      "lugar": "El Maquinal",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2048,
+      "h": 1365
+    },
+    {
+      "imagen": "fotos/1796771497450-dsc03818.jpg",
+      "miniatura": "fotos/mini/1796771497450-dsc03818.jpg",
+      "titulo": "",
+      "serie": "huntr-en-el-maquinal",
+      "general": false,
+      "lugar": "El Maquinal",
+      "anio": "",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2048,
+      "h": 1365
+    },
+    {
+      "imagen": "fotos/1796771498050-dsc03988.jpg",
+      "miniatura": "fotos/mini/1796771498050-dsc03988.jpg",
+      "titulo": "Huntr Ft Saramalacara - Cortarme las alas",
+      "serie": "huntr-en-el-maquinal",
+      "general": false,
+      "lugar": "El Maquinal",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2048,
+      "h": 1365
+    },
+    {
+      "imagen": "fotos/1796771498233-dsc04042.jpg",
+      "miniatura": "fotos/mini/1796771498233-dsc04042.jpg",
+      "titulo": "",
+      "serie": "huntr-en-el-maquinal",
+      "general": false,
+      "lugar": "",
+      "anio": "",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2048,
+      "h": 1365
     }
   ]
 }
