@@ -66,6 +66,126 @@
       "mostrar": true,
       "w": 2400,
       "h": 1600
+    },
+    {
+      "imagen": "fotos/1796768009184-untitled-233-3.jpg",
+      "miniatura": "fotos/mini/1796768009184-untitled-233-3.jpg",
+      "titulo": "",
+      "serie": "",
+      "lugar": "Ciudad de gatos",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2048,
+      "h": 1347
+    },
+    {
+      "imagen": "fotos/1796768009464-untitled-233-4.jpg",
+      "miniatura": "fotos/mini/1796768009464-untitled-233-4.jpg",
+      "titulo": "",
+      "serie": "marttein-en-ciudad-de-gatos",
+      "lugar": "Ciudad de gatos",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2048,
+      "h": 1347
+    },
+    {
+      "imagen": "fotos/1796768009748-tres-dos-uno.jpg",
+      "miniatura": "fotos/mini/1796768009748-tres-dos-uno.jpg",
+      "titulo": "",
+      "serie": "marttein-en-ciudad-de-gatos",
+      "lugar": "Ciudad de gatos",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 1353,
+      "h": 2048
+    },
+    {
+      "imagen": "fotos/1796768010083-tres-dos-uno-2.jpg",
+      "miniatura": "fotos/mini/1796768010083-tres-dos-uno-2.jpg",
+      "titulo": "",
+      "serie": "",
+      "lugar": "Ciudad de gatos",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 1353,
+      "h": 2048
+    },
+    {
+      "imagen": "fotos/1796768011264-ultima.jpg",
+      "miniatura": "fotos/mini/1796768011264-ultima.jpg",
+      "titulo": "",
+      "serie": "marttein-en-ciudad-de-gatos",
+      "lugar": "Ciudad de gatos",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 1347,
+      "h": 2048
+    },
+    {
+      "imagen": "fotos/1796768013414-untitled-2.jpg",
+      "miniatura": "fotos/mini/1796768013414-untitled-2.jpg",
+      "titulo": "",
+      "serie": "",
+      "lugar": "Ciudad de gatos",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 1423,
+      "h": 2048
+    },
+    {
+      "imagen": "fotos/1796768015564-untitled-2-2.jpg",
+      "miniatura": "fotos/mini/1796768015564-untitled-2-2.jpg",
+      "titulo": "",
+      "serie": "marttein-en-ciudad-de-gatos",
+      "lugar": "Ciudad de gatos",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 1290,
+      "h": 2048
+    },
+    {
+      "imagen": "fotos/1796768015814-untitled-3.jpg",
+      "miniatura": "fotos/mini/1796768015814-untitled-3.jpg",
+      "titulo": "",
+      "serie": "",
+      "lugar": "Ciudad de gatos",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 1448,
+      "h": 2048
+    },
+    {
+      "imagen": "fotos/1796768015964-untitled-3-2.jpg",
+      "miniatura": "fotos/mini/1796768015964-untitled-3-2.jpg",
+      "titulo": "",
+      "serie": "marttein-en-ciudad-de-gatos",
+      "lugar": "Ciudad de gatos",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 1258,
+      "h": 2048
+    },
+    {
+      "imagen": "fotos/1796768016116-untitled-23.jpg",
+      "miniatura": "fotos/mini/1796768016116-untitled-23.jpg",
+      "titulo": "",
+      "serie": "marttein-en-ciudad-de-gatos",
+      "lugar": "Ciudad de gatos",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2048,
+      "h": 1501
     }
   ]
 }
