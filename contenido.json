@@ -9,6 +9,63 @@
   "email": "alvarojulianbaez@gmail.com",
   "instagram": "yelmo.mov",
   "telefono": "",
-  "series": [],
-  "fotos": []
+  "series": [
+    {
+      "id": "marttein-en-ciudad-de-gatos",
+      "titulo": "Marttein En Ciudad de Gatos",
+      "anio": "2026",
+      "texto": "",
+      "mostrar": true
+    }
+  ],
+  "fotos": [
+    {
+      "imagen": "fotos/1796766916542-dsc05083.jpg",
+      "miniatura": "fotos/mini/1796766916542-dsc05083.jpg",
+      "titulo": "",
+      "serie": "",
+      "lugar": "",
+      "anio": "",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2400,
+      "h": 1600
+    },
+    {
+      "imagen": "fotos/1796766917642-dsc05168.jpg",
+      "miniatura": "fotos/mini/1796766917642-dsc05168.jpg",
+      "titulo": "",
+      "serie": "",
+      "lugar": "",
+      "anio": "",
+      "destacada": true,
+      "mostrar": true,
+      "w": 2400,
+      "h": 1600
+    },
+    {
+      "imagen": "fotos/1796766928141-dsc05305.jpg",
+      "miniatura": "fotos/mini/1796766928141-dsc05305.jpg",
+      "titulo": "",
+      "serie": "",
+      "lugar": "",
+      "anio": "",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2400,
+      "h": 1826
+    },
+    {
+      "imagen": "fotos/1796766938307-dsc05426.jpg",
+      "miniatura": "fotos/mini/1796766938307-dsc05426.jpg",
+      "titulo": "",
+      "serie": "",
+      "lugar": "",
+      "anio": "",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2400,
+      "h": 1600
+    }
+  ]
 }
