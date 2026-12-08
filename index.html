@@ -125,7 +125,7 @@ footer .wrap{padding-block:20px}
 /* Panel */
 .panel{position:fixed;inset:0;z-index:30;display:none;background:rgba(0,0,0,.45)}
 .panel.on{display:block}
-.pbox{position:absolute;top:0;right:0;bottom:0;width:min(680px,100%);background:var(--bg);overflow-y:auto;box-shadow:-12px 0 40px rgba(0,0,0,.25)}
+.pbox{position:absolute;top:0;right:0;bottom:0;width:min(920px,100%);background:var(--bg);overflow-y:auto;box-shadow:-12px 0 40px rgba(0,0,0,.25)}
 .phead{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 18px}
 .phead .fila1{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .phead strong{font-stretch:125%;font-size:16px}
@@ -158,6 +158,36 @@ textarea{resize:vertical;line-height:1.45}
 .nota{font-size:13px;color:var(--soft);margin:6px 0 12px}
 .rprev{display:flex;gap:12px;align-items:center;margin-bottom:12px}
 .rprev img{width:72px;height:90px;object-fit:cover;background:var(--ph)}
+.ptabs{display:flex;gap:2px;margin-top:6px;overflow-x:auto}
+.ptabs button{font:inherit;font-size:15px;background:none;border:0;border-bottom:2px solid transparent;padding:8px 12px;color:var(--soft);cursor:pointer;min-height:44px;white-space:nowrap}
+.ptabs button[aria-selected=true]{color:var(--ink);border-color:var(--rec);font-weight:600}
+.phead .estado{margin:4px 0 0;min-height:0;font-size:13px}
+.pbody.sobre{outline:2px dashed var(--rec);outline-offset:-8px}
+.barra{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.barra select,.lote select{font:inherit;font-size:16px;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);max-width:100%}
+.subirbtn{position:relative;display:inline-flex;align-items:center}.subirbtn input{position:absolute;opacity:0;width:1px;height:1px}
+.lote{position:sticky;top:0;z-index:1;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px;margin:8px 0 12px;box-shadow:0 6px 20px rgba(0,0,0,.1)}
+.lote .grupo{display:flex;flex-wrap:wrap;gap:6px}
+.grilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+.tile{position:relative;aspect-ratio:1;background:var(--ph);border-radius:4px;overflow:hidden;cursor:grab;user-select:none;-webkit-user-select:none}
+.tile img{width:100%;height:100%;object-fit:cover;cursor:pointer;-webkit-touch-callout:none}
+.tile.oculta img{opacity:.35}
+.tile.sel{outline:3px solid var(--rec);outline-offset:-3px}
+.tsel{position:absolute;top:4px;left:4px;width:36px;height:36px;border-radius:50%;border:2px solid #fff;background:rgba(0,0,0,.35);color:transparent;font-size:16px;line-height:1;cursor:pointer;padding:0}
+.tile.sel .tsel{background:var(--rec);color:#fff;border-color:var(--rec)}
+.badges{position:absolute;left:4px;right:4px;bottom:4px;display:flex;flex-wrap:wrap;gap:3px;pointer-events:none}
+.badges b,.badges i{font:600 11px/1.3 Archivo,sans-serif;background:rgba(0,0,0,.7);color:#fff;padding:2px 5px;border-radius:3px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.badges b{background:var(--rec)}
+.fantasma{opacity:.3}
+.datos{display:grid;gap:6px}
+.editor{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+.editor>img{width:100%;max-height:65vh;object-fit:contain;background:var(--ph)}
+.editor select{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:9px 10px;min-height:44px;width:100%}
+.scard{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);align-items:start}
+.scard.oculta .datos,.scard.oculta .stapa{opacity:.45}
+.stapa{width:72px;height:72px;background:var(--ph);overflow:hidden}.stapa img{width:100%;height:100%;object-fit:cover}
+.scard input,.scard textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:9px 10px;min-height:44px;width:100%}
+@media(max-width:600px){.editor{grid-template-columns:minmax(0,1fr)}.scard{grid-template-columns:56px minmax(0,1fr)}.stapa{width:56px;height:56px}.scard .ops{grid-column:1/-1;grid-template-columns:repeat(3,44px)}.grilla{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}}
 @media(max-width:760px){.shead,.info,.info.sinret,.contacto .wrap{grid-template-columns:minmax(0,1fr)}.info-b{padding-top:0}.hero-links{align-items:flex-start}}
 @media(max-width:600px){.mosaico{gap:6px}.lb figure{padding:60px 8px 8px}.ant,.sig{top:auto;bottom:70px;translate:none}nav a{padding:10px 7px;font-size:14px}.marca{font-size:14px}.dos{grid-template-columns:minmax(0,1fr)}.fila{grid-template-columns:56px minmax(0,1fr)}.fila>img{width:56px;height:56px}.fila .ops{grid-column:1/-1;grid-template-columns:repeat(3,44px)}.lbacc small{display:none}}
 @media(prefers-reduced-motion:reduce){.marca i{animation:none}.mosaico img,.tapa img{transition:none}.mosaico button:hover img,.card:hover .tapa img{transform:none}}
@@ -227,12 +257,14 @@ textarea{resize:vertical;line-height:1.45}
   <div class="pbox">
     <div class="phead">
       <div class="fila1"><strong>Administrar</strong><div style="display:flex;gap:8px"><button class="btn pri" id="pguardar">Guardar y publicar</button><button class="btn" id="pcerrar" aria-label="Cerrar panel">×</button></div></div>
-      <div class="pnav" id="pnav"><a href="#" data-ir="p-series">Series</a><a href="#" data-ir="p-fotos">Fotos</a><a href="#" data-ir="p-info">Info</a><a href="#" data-ir="p-datos">Datos y contacto</a></div>
+      <div class="ptabs" id="pnav" role="tablist"><button type="button" role="tab" data-tab="fotos">Fotos</button><button type="button" role="tab" data-tab="series">Series</button><button type="button" role="tab" data-tab="textos">Textos</button><button type="button" role="tab" data-tab="contacto">Contacto</button></div>
+      <p class="estado" id="pestado" aria-live="polite"></p>
     </div>
     <div class="pbody" id="pbody"></div>
   </div>
 </div>
 
+<script src="sortable.min.js"></script>
 <script>
 {
 const $ = id => document.getElementById(id);
@@ -272,7 +304,7 @@ const leerLS = k => { try { return JSON.parse(localStorage.getItem(k)); } catch 
 const grabarLS = (k,v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } };
 const visibles = () => (datos.fotos || []).filter(f => f && f.imagen && f.mostrar !== false);
 const fotosDe = id => visibles().filter(f => f.serie === id);
-const enGaleria = () => visibles().filter(f => !f.serie || !(datos.series || []).some(s => s.id === f.serie));
+const enGaleria = () => visibles().filter(f => !f.serie || !(datos.series || []).some(s => s.id === f.serie) || f.general);
 const seriesVis = () => (datos.series || []).filter(s => s.mostrar !== false && fotosDe(s.id).length);
 
 // ---------- Partes comunes ----------
@@ -436,7 +468,7 @@ function ghCfg(){
 }
 function normalizar(d){ d.fotos = d.fotos || []; d.series = d.series || []; return d; }
 function abrirPanel(){
-  ed = normalizar(clone(datos)); gh = ghCfg(); elegidas.clear();
+  ed = normalizar(clone(datos)); gh = ghCfg(); elegidas.clear(); editando = null; marcarSucio(false);
   $("panel").classList.add("on"); document.body.style.overflow = "hidden";
   if (demo) return pintarPanel("");
   if (!(gh.owner && gh.repo && gh.token)) return pintarConexion();
@@ -447,15 +479,14 @@ function cerrarPanel(){
   if (location.hash === "#admin") history.replaceState(null, "", location.pathname + location.search);
 }
 function pintarConexion(msg){
-  $("pguardar").hidden = true; $("pnav").hidden = true;
+  $("pguardar").hidden = true; $("pnav").hidden = true; estado(msg, !!msg);
   $("pbody").innerHTML = `
     <h3>Conectar con GitHub</h3>
     <p class="nota">Se hace una sola vez en cada computadora o celular. Los datos quedan guardados solo en este navegador.</p>
     <div class="dos"><label class="campo">Usuario<input id="gowner" value="${esc(gh.owner||"")}" autocomplete="off"></label>
     <label class="campo">Repositorio<input id="grepo" value="${esc(gh.repo||"")}" autocomplete="off"></label></div>
     <label class="campo">Token de acceso<input id="gtoken" type="password" value="${esc(gh.token||"")}" autocomplete="off"></label>
-    <button class="btn pri" id="gconectar">Conectar</button>
-    <p class="estado${msg ? " err" : ""}" id="pestado">${esc(msg||"")}</p>`;
+    <button class="btn pri" id="gconectar">Conectar</button>`;
   $("gconectar").onclick = () => {
     gh = {...gh, owner: $("gowner").value.trim(), repo: $("grepo").value.trim(), token: $("gtoken").value.trim()};
     grabarLS(GH_KEY, gh); cargarDesdeGitHub();
@@ -470,124 +501,183 @@ async function cargarDesdeGitHub(){
   $("pbody").innerHTML = `<p class="estado">Cargando…</p>`;
   try {
     const j = await api(`contenido.json?ref=${encodeURIComponent(gh.branch)}`);
-    sha = j.sha; ed = normalizar(JSON.parse(unb64(j.content))); elegidas.clear();
+    sha = j.sha; ed = normalizar(JSON.parse(unb64(j.content))); elegidas.clear(); editando = null; marcarSucio(false);
     pintarPanel("");
   } catch (e) { pintarConexion(e.message); }
 }
 
-function pintarPanel(msg, err){
+// ---- Panel: pestañas, grilla de fotos ordenable, editor y acciones de a varias ----
+let ptab = "fotos", editando = null, sucio = false, sortable = null;
+const serieValida = f => !!f.serie && ed.series.some(s => s.id === f.serie);
+const enGalPanel = f => !serieValida(f) || !!f.general;
+const nombreSerie = id => (ed.series.find(s => s.id === id) || {}).titulo || "";
+const optSeries = v => [["", "Galería principal (sin serie)"], ...ed.series.map(s => [s.id, s.titulo || "Serie sin título"])].map(([id,t]) => `<option value="${esc(id)}"${id === (v||"") ? " selected" : ""}>${esc(t)}</option>`).join("");
+const vistaFotos = () => ed.fotos.map((f,i) => [f,i]).filter(([f]) => pf === "" || (pf === "_sin" ? enGalPanel(f) : f.serie === pf));
+function estado(msg, err){ const p = $("pestado"); p.textContent = msg || ""; p.classList.toggle("err", !!err); }
+function marcarSucio(v = true){ sucio = v; $("pguardar").textContent = v ? "Guardar y publicar •" : "Guardar y publicar"; }
+
+function pintarPanel(msg = "", err){
   $("pguardar").hidden = false; $("pnav").hidden = false;
-  const S = ed.series, nombreS = id => (S.find(s => s.id === id) || {}).titulo || "";
-  const optS = v => [["", "Galería principal"], ...S.map(s => [s.id, s.titulo || "Serie sin título"])].map(([id,t]) => `<option value="${esc(id)}"${id === (v||"") ? " selected" : ""}>${esc(t)}</option>`).join("");
-  const enFiltro = f => pf === "" || (pf === "_sin" ? !f.serie || !S.some(s => s.id === f.serie) : f.serie === pf);
-  const idx = ed.fotos.map((f,i) => [f,i]).filter(([f]) => enFiltro(f));
-  $("pbody").innerHTML = `
-    ${demo ? `<p class="nota">Modo demostración: los cambios se guardan solo en este navegador para que pruebes el panel. En la página publicada, «Guardar y publicar» sube todo a internet.</p>` : ""}
-    <details${S.length ? " open" : ""}><summary><h3 id="p-series" style="display:inline-block">Series (opcional, ${S.length})</h3></summary>
-    <p class="nota">Para más adelante: agrupar fotos en proyectos, cada uno con su página. Las fotos sin serie van a la galería principal. La tapa de cada serie es su primera foto.</p>
-    ${S.map((s,i) => `
-      <div class="fila sinimg${s.mostrar === false ? " oculta" : ""}" data-s="${i}">
-        <div class="datos">
-          <div class="dos"><input data-sk="titulo" value="${esc(s.titulo||"")}" placeholder="Título de la serie" aria-label="Título de la serie"><input data-sk="anio" value="${esc(s.anio||"")}" placeholder="Año" aria-label="Año"></div>
-          <textarea data-sk="texto" rows="3" placeholder="Texto de la serie (opcional)" aria-label="Texto de la serie">${esc(s.texto||"")}</textarea>
-          <div class="checks"><label><input type="checkbox" data-sk="mostrar"${s.mostrar !== false ? " checked" : ""}> Mostrar</label><span class="nota" style="margin:0">${ed.fotos.filter(f => f.serie === s.id).length} fotos</span></div>
-        </div>
-        <div class="ops"><button class="btn" data-sop="arriba" aria-label="Subir serie"${i === 0 ? " disabled" : ""}>↑</button><button class="btn" data-sop="abajo" aria-label="Bajar serie"${i === S.length-1 ? " disabled" : ""}>↓</button><button class="btn" data-sop="borrar" aria-label="Borrar serie">×</button></div>
-      </div>`).join("")}
-    <p><button class="btn" id="nuevaserie">+ Nueva serie</button></p></details>
-
-    <h3 id="p-fotos">Fotos</h3>
-    <label class="campo">Ver en el panel<select id="pfiltro"><option value="">Todas (${ed.fotos.length})</option>${S.map(s => `<option value="${esc(s.id)}"${pf === s.id ? " selected" : ""}>${esc(s.titulo || "Serie sin título")} (${ed.fotos.filter(f => f.serie === s.id).length})</option>`).join("")}<option value="_sin"${pf === "_sin" ? " selected" : ""}>Galería principal</option></select></label>
-    <label class="subir" id="subir">Arrastrá fotos acá o tocá para elegirlas<br><small>${pf && pf !== "_sin" ? `Se agregan a «${esc(nombreS(pf))}». ` : ""}Se achican automáticamente para la web</small><input type="file" id="archivos" accept="image/jpeg,image/png,image/webp" multiple></label>
-    ${idx.length ? `<div class="checks" style="margin:10px 0 4px;align-items:center"><button class="btn" id="elegirtodas">${idx.every(([f]) => elegidas.has(f)) ? "Desmarcar todas" : "Elegir todas las de esta vista"}</button>${elegidas.size ? `<span>${elegidas.size} elegida(s) → mover a</span><select id="moverA" class="btn" aria-label="Mover a">${optS("")}</select><button class="btn pri" id="mover">Mover</button>` : `<span class="nota" style="margin:0">Marcá «Elegir» en varias fotos para moverlas juntas a una serie.</span>`}</div>` : ""}
-    ${idx.map(([f,i], k) => `
-      <div class="fila${f.mostrar === false ? " oculta" : ""}" data-i="${i}">
-        <img src="${esc(f.miniatura || f.imagen)}" alt="">
-        <div class="datos">
-          <select data-k="serie" aria-label="Serie">${optS(f.serie)}</select>
-          <input data-k="titulo" value="${esc(f.titulo||"")}" placeholder="Título (opcional)" aria-label="Título">
-          <div class="dos"><input data-k="lugar" value="${esc(f.lugar||"")}" placeholder="Lugar" aria-label="Lugar"><input data-k="anio" value="${esc(f.anio||"")}" placeholder="Año" aria-label="Año"></div>
-          <div class="checks"><label><input type="checkbox" data-k="sel"${elegidas.has(f) ? " checked" : ""}> Elegir</label><label><input type="checkbox" data-k="mostrar"${f.mostrar !== false ? " checked" : ""}> Mostrar</label><label><input type="radio" name="dest" data-k="destacada"${f.destacada ? " checked" : ""}> Foto de portada del sitio</label></div>
-        </div>
-        <div class="ops"><button class="btn" data-op="arriba" aria-label="Subir en el orden"${k === 0 ? " disabled" : ""}>↑</button><button class="btn" data-op="abajo" aria-label="Bajar en el orden"${k === idx.length-1 ? " disabled" : ""}>↓</button><button class="btn" data-op="borrar" aria-label="Quitar foto">×</button></div>
-      </div>`).join("") || `<p class="nota">No hay fotos en esta vista.</p>`}
-
-    <h3 id="p-info">Info</h3>
-    <div class="rprev">${ed.retrato ? `<img src="${esc(ed.retrato)}" alt="Retrato actual">` : ""}<label class="btn" style="display:inline-flex;align-items:center;position:relative">${ed.retrato ? "Cambiar retrato" : "Subir retrato"}<input type="file" id="aretrato" accept="image/jpeg,image/png,image/webp" style="position:absolute;opacity:0;width:1px;height:1px"></label>${ed.retrato ? `<button class="btn" id="sinretrato">Quitar</button>` : ""}</div>
-    <label class="campo">Sobre mí (dejá una línea en blanco entre párrafos)<textarea data-g="sobre" rows="6">${esc(ed.sobre||"")}</textarea></label>
-    <label class="campo">Servicios (uno por línea)<textarea data-g="servicios" rows="3">${esc(ed.servicios||"")}</textarea></label>
-    <label class="campo">Trayectoria (opcional, una línea por ítem: muestras, publicaciones, clientes)<textarea data-g="trayectoria" rows="5">${esc(ed.trayectoria||"")}</textarea></label>
-
-    <h3 id="p-datos">Datos y contacto</h3>
-    <div class="dos">
-      <label class="campo">Nombre<input data-g="nombre" value="${esc(ed.nombre||"")}"></label>
-      <label class="campo">Productora<input data-g="productora" value="${esc(ed.productora||"")}"></label>
-    </div>
-    <label class="campo">Rol (en la portada)<input data-g="rol" value="${esc(ed.rol||"")}"></label>
-    <div class="dos">
-      <label class="campo">Email<input data-g="email" type="email" value="${esc(ed.email||"")}"></label>
-      <label class="campo">Instagram (sin @)<input data-g="instagram" value="${esc(ed.instagram||"")}"></label>
-    </div>
-    <label class="campo">WhatsApp (ej. +54 9 11 1234-5678)<input data-g="telefono" value="${esc(ed.telefono||"")}"></label>
-    <p class="estado${err ? " err" : ""}" id="pestado">${esc(msg)}</p>
-    ${!demo ? `<p class="nota"><button class="btn" id="desconectar">Desconectar este navegador</button></p>` : ""}`;
+  if (pf && pf !== "_sin" && !ed.series.some(s => s.id === pf)) pf = "";
+  $("pnav").querySelectorAll("button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === ptab));
+  const html = {fotos: htmlFotos, series: htmlSeries, textos: htmlTextos, contacto: htmlContacto}[ptab]();
+  $("pbody").innerHTML = (demo ? `<p class="nota">Modo demostración: los cambios se guardan solo en este navegador. En la página publicada, «Guardar y publicar» sube todo a internet.</p>` : "") + html;
+  estado(msg, err);
+  if (sortable) { sortable.destroy(); sortable = null; }
+  const g = $("grilla");
+  if (g && window.Sortable) sortable = Sortable.create(g, {
+    animation: 150, delay: 160, delayOnTouchOnly: true, filter: ".tsel", preventOnFilter: false, ghostClass: "fantasma",
+    onEnd: ev => {
+      if (ev.oldIndex === ev.newIndex) return;
+      const pos = [...g.children].map(x => +x.dataset.i), objs = pos.map(i => ed.fotos[i]);
+      [...pos].sort((a,b) => a - b).forEach((p,k) => ed.fotos[p] = objs[k]);
+      marcarSucio(); pintarPanel("Orden cambiado.");
+    }
+  });
   if ($("desconectar")) $("desconectar").onclick = () => { try { localStorage.removeItem(GH_KEY); } catch {} cerrarPanel(); };
 }
 
-$("pnav").addEventListener("click", e => { const a = e.target.closest("a[data-ir]"); if (!a) return; e.preventDefault(); const t = $(a.dataset.ir); if (t) t.scrollIntoView({behavior: "smooth"}); });
+function htmlFotos(){
+  if (editando && ed.fotos.includes(editando)) return htmlEditor();
+  editando = null;
+  const v = vistaFotos(), S = ed.series;
+  const filtro = `<select id="pfiltro" aria-label="Qué fotos ver">
+    <option value=""${pf === "" ? " selected" : ""}>Todas las fotos (${ed.fotos.length})</option>
+    <option value="_sin"${pf === "_sin" ? " selected" : ""}>Galería principal (${ed.fotos.filter(enGalPanel).length})</option>
+    ${S.map(s => `<option value="${esc(s.id)}"${pf === s.id ? " selected" : ""}>Serie: ${esc(s.titulo || "sin título")} (${ed.fotos.filter(f => f.serie === s.id).length})</option>`).join("")}</select>`;
+  const destino = pf && pf !== "_sin" ? `a la serie «${esc(nombreSerie(pf))}»` : "a la galería principal";
+  const lote = elegidas.size ? `<div class="lote" role="toolbar" aria-label="Acciones con las fotos elegidas">
+    <strong>${elegidas.size} elegida(s)</strong>
+    <span class="grupo"><select id="moverA" aria-label="Mover a">${optSeries(pf && pf !== "_sin" ? pf : "")}</select><button class="btn pri" data-lote="mover">Mover</button></span>
+    <span class="grupo"><button class="btn" data-lote="gal+">Sumar a la galería</button><button class="btn" data-lote="gal-">Sacar de la galería</button></span>
+    <span class="grupo"><button class="btn" data-lote="ocultar">Ocultar</button><button class="btn" data-lote="mostrar">Mostrar</button><button class="btn" data-lote="quitar">Quitar</button><button class="btn" data-lote="ninguna">Cancelar</button></span></div>` : "";
+  const insignias = f => [
+    f.destacada ? `<b title="Portada del sitio">★ Portada</b>` : "",
+    pf === "" || pf === "_sin" ? (serieValida(f) ? `<i>${esc(nombreSerie(f.serie))}${f.general ? " + galería" : ""}</i>` : (pf === "" ? `<i>Galería</i>` : "")) : (f.general ? `<i>+ galería</i>` : ""),
+    f.mostrar === false ? `<i>Oculta</i>` : ""].join("");
+  return `<div class="barra">${filtro}<label class="btn pri subirbtn">Subir fotos<input type="file" id="archivos" accept="image/jpeg,image/png,image/webp" multiple></label>${v.length ? `<button class="btn" id="elegirtodas">${v.every(([f]) => elegidas.has(f)) ? "No elegir ninguna" : "Elegir todas"}</button>` : ""}</div>
+    <p class="nota">Las fotos nuevas van ${destino}. Arrastrá una foto para cambiar el orden (en el celular, mantenela apretada un instante). Tocá una foto para editarla y el círculo para elegir varias. También podés soltar archivos acá.</p>
+    ${lote}
+    <div class="grilla" id="grilla">${v.map(([f,i]) => `<div class="tile${f.mostrar === false ? " oculta" : ""}${elegidas.has(f) ? " sel" : ""}" data-i="${i}">
+      <img src="${esc(f.miniatura || f.imagen)}" alt="Editar foto" data-ed="${i}" draggable="false">
+      <button type="button" class="tsel" data-sel="${i}" aria-label="Elegir foto" aria-pressed="${elegidas.has(f)}">✓</button>
+      <span class="badges">${insignias(f)}</span></div>`).join("")}</div>
+    ${v.length ? "" : `<p class="nota">No hay fotos en esta vista.</p>`}`;
+}
+
+function htmlEditor(){
+  const f = editando, i = ed.fotos.indexOf(f), v = vistaFotos(), k = v.findIndex(([x]) => x === f);
+  return `<div class="barra"><button class="btn" id="edvolver">← Volver a las fotos</button><span class="nota" style="margin:0">${k >= 0 ? `${k+1} de ${v.length}` : ""}</span>
+    <span style="margin-left:auto;display:flex;gap:6px"><button class="btn" id="edant" aria-label="Foto anterior"${k <= 0 ? " disabled" : ""}>‹</button><button class="btn" id="edsig" aria-label="Foto siguiente"${k < 0 || k >= v.length-1 ? " disabled" : ""}>›</button></span></div>
+    <div class="editor" data-i="${i}">
+      <img src="${esc(f.imagen)}" alt="">
+      <div class="datos">
+        <label class="campo">Serie<select data-k="serie">${optSeries(f.serie)}</select></label>
+        ${serieValida(f) ? `<div class="checks"><label><input type="checkbox" data-k="general"${f.general ? " checked" : ""}> Mostrar también en la galería principal</label></div>` : ""}
+        <label class="campo">Título (opcional)<input data-k="titulo" value="${esc(f.titulo||"")}"></label>
+        <div class="dos"><label class="campo">Lugar<input data-k="lugar" value="${esc(f.lugar||"")}"></label><label class="campo">Año<input data-k="anio" value="${esc(f.anio||"")}"></label></div>
+        <div class="checks"><label><input type="checkbox" data-k="mostrar"${f.mostrar !== false ? " checked" : ""}> Mostrar en la página</label><label><input type="checkbox" data-k="destacada"${f.destacada ? " checked" : ""}> Foto de portada del sitio</label></div>
+        <div class="checks" style="margin-top:8px"><button class="btn" data-pos="ini">Mover al principio</button><button class="btn" data-pos="fin">Mover al final</button><button class="btn" data-pos="quitar">Quitar foto</button></div>
+      </div>
+    </div>`;
+}
+
+function htmlSeries(){
+  const S = ed.series;
+  return `<p class="nota">Cada serie tiene su propia página; su tapa es su primera foto. Una foto puede estar en una serie y, además, en la galería principal (se marca en la foto o con «Sumar a la galería»).</p>
+    ${S.map((s,i) => { const fs = ed.fotos.filter(f => f.serie === s.id), t = fs[0];
+      return `<div class="scard${s.mostrar === false ? " oculta" : ""}" data-s="${i}">
+        <div class="stapa">${t ? `<img src="${esc(t.miniatura || t.imagen)}" alt="">` : ""}</div>
+        <div class="datos">
+          <div class="dos"><input data-sk="titulo" value="${esc(s.titulo||"")}" placeholder="Título de la serie" aria-label="Título de la serie"><input data-sk="anio" value="${esc(s.anio||"")}" placeholder="Año" aria-label="Año"></div>
+          <textarea data-sk="texto" rows="3" placeholder="Texto de la serie (opcional)" aria-label="Texto de la serie">${esc(s.texto||"")}</textarea>
+          <div class="checks"><label><input type="checkbox" data-sk="mostrar"${s.mostrar !== false ? " checked" : ""}> Mostrar</label><button class="btn" data-verserie="${esc(s.id)}">Ver sus ${fs.length} fotos</button></div>
+        </div>
+        <div class="ops"><button class="btn" data-sop="arriba" aria-label="Subir serie"${i === 0 ? " disabled" : ""}>↑</button><button class="btn" data-sop="abajo" aria-label="Bajar serie"${i === S.length-1 ? " disabled" : ""}>↓</button><button class="btn" data-sop="borrar" aria-label="Borrar serie">×</button></div>
+      </div>`; }).join("")}
+    <p><button class="btn pri" id="nuevaserie">+ Nueva serie</button></p>`;
+}
+
+function htmlTextos(){
+  return `<label class="campo">Rol (en la portada)<input data-g="rol" value="${esc(ed.rol||"")}"></label>
+    <label class="campo">Sobre mí (dejá una línea en blanco entre párrafos)<textarea data-g="sobre" rows="6">${esc(ed.sobre||"")}</textarea></label>
+    <label class="campo">Servicios (uno por línea)<textarea data-g="servicios" rows="3">${esc(ed.servicios||"")}</textarea></label>
+    <label class="campo">Trayectoria (opcional, una línea por ítem)<textarea data-g="trayectoria" rows="4">${esc(ed.trayectoria||"")}</textarea></label>
+    <div class="rprev">${ed.retrato ? `<img src="${esc(ed.retrato)}" alt="Retrato actual">` : ""}<label class="btn subirbtn">${ed.retrato ? "Cambiar retrato" : "Subir retrato (opcional)"}<input type="file" id="aretrato" accept="image/jpeg,image/png,image/webp"></label>${ed.retrato ? `<button class="btn" id="sinretrato">Quitar</button>` : ""}</div>`;
+}
+function htmlContacto(){
+  return `<div class="dos"><label class="campo">Nombre<input data-g="nombre" value="${esc(ed.nombre||"")}"></label><label class="campo">Productora (va en la barra de arriba)<input data-g="productora" value="${esc(ed.productora||"")}"></label></div>
+    <div class="dos"><label class="campo">Email<input data-g="email" type="email" value="${esc(ed.email||"")}"></label><label class="campo">Instagram (sin @)<input data-g="instagram" value="${esc(ed.instagram||"")}"></label></div>
+    <label class="campo">WhatsApp (opcional)<input data-g="telefono" value="${esc(ed.telefono||"")}"></label>
+    ${!demo ? `<p class="nota" style="margin-top:24px"><button class="btn" id="desconectar">Desconectar este navegador</button></p>` : ""}`;
+}
+
+$("pnav").addEventListener("click", e => { const b = e.target.closest("button[data-tab]"); if (!b) return; ptab = b.dataset.tab; editando = null; pintarPanel(); $("pbody").parentNode.scrollTop = 0; });
 $("pbody").addEventListener("input", e => {
   const t = e.target;
-  if (t.dataset.g) ed[t.dataset.g] = t.value;
+  if (t.dataset.g) { ed[t.dataset.g] = t.value; marcarSucio(); }
   const sr = t.closest("[data-s]");
-  if (sr && t.dataset.sk) { const s = ed.series[+sr.dataset.s]; s[t.dataset.sk] = t.type === "checkbox" ? t.checked : t.value; if (t.type === "checkbox") sr.classList.toggle("oculta", !t.checked); }
-  const fila = t.closest(".fila[data-i]"); if (!fila || !t.dataset.k) return;
-  const f = ed.fotos[+fila.dataset.i], k = t.dataset.k;
-  if (["titulo","lugar","anio","serie"].includes(k)) f[k] = t.value;
-  if (k === "mostrar") { f.mostrar = t.checked; fila.classList.toggle("oculta", !t.checked); }
-  if (k === "sel") { if (t.checked) elegidas.add(f); else elegidas.delete(f); }
-  if (k === "destacada") ed.fotos.forEach((x,j) => x.destacada = j === +fila.dataset.i);
+  if (sr && t.dataset.sk) { const s = ed.series[+sr.dataset.s]; s[t.dataset.sk] = t.type === "checkbox" ? t.checked : t.value; if (t.type === "checkbox") sr.classList.toggle("oculta", !t.checked); marcarSucio(); }
+  const ho = t.closest(".editor[data-i]"); if (!ho || !t.dataset.k) return;
+  const f = ed.fotos[+ho.dataset.i], k = t.dataset.k;
+  if (["titulo","lugar","anio"].includes(k)) f[k] = t.value;
+  if (k === "mostrar" || k === "general") f[k] = t.checked;
+  if (k === "destacada") ed.fotos.forEach(x => x.destacada = x === f && t.checked);
+  marcarSucio();
 });
 $("pbody").addEventListener("change", e => {
   const t = e.target;
-  if (t.id === "pfiltro") { pf = t.value; pintarPanel(""); }
+  if (t.id === "pfiltro") { pf = t.value; elegidas.clear(); pintarPanel(); }
   else if (t.id === "archivos") agregar(t.files);
   else if (t.id === "aretrato") cambiarRetrato(t.files[0]);
-  else if (t.dataset.sk === "titulo" || t.dataset.k === "serie" || t.dataset.k === "sel") pintarPanel("");
+  else if (t.dataset.k === "serie") { const f = ed.fotos[+t.closest(".editor").dataset.i]; f.serie = t.value; if (!t.value) f.general = false; marcarSucio(); pintarPanel(); }
+  else if (t.dataset.sk === "titulo") pintarPanel();
 });
 $("pbody").addEventListener("click", e => {
-  const t = e.target;
-  if (t.id === "elegirtodas") {
-    const vis = [...$("pbody").querySelectorAll(".fila[data-i]")].map(x => ed.fotos[+x.dataset.i]);
-    const todas = vis.every(f => elegidas.has(f)); vis.forEach(f => todas ? elegidas.delete(f) : elegidas.add(f)); pintarPanel(""); return;
+  const t = e.target, F = ed.fotos;
+  const sel = t.closest("[data-sel]");
+  if (sel) { const f = F[+sel.dataset.sel]; elegidas.has(f) ? elegidas.delete(f) : elegidas.add(f); return pintarPanel(); }
+  const abre = t.closest("[data-ed]");
+  if (abre) { editando = F[+abre.dataset.ed]; return pintarPanel(); }
+  if (t.id === "elegirtodas") { const v = vistaFotos().map(([f]) => f), todas = v.every(f => elegidas.has(f)); v.forEach(f => todas ? elegidas.delete(f) : elegidas.add(f)); return pintarPanel(); }
+  const lo = t.closest("[data-lote]");
+  if (lo) {
+    const a = lo.dataset.lote, n = elegidas.size; let msg = "";
+    if (a === "mover") { const d = $("moverA").value; elegidas.forEach(f => { f.serie = d; if (!d) f.general = false; }); msg = `${n} foto(s) movidas a «${nombreSerie(d) || "la galería principal"}».`; }
+    if (a === "gal+") { elegidas.forEach(f => f.general = true); msg = `${n} foto(s) también en la galería principal.`; }
+    if (a === "gal-") { let sin = 0; elegidas.forEach(f => serieValida(f) ? f.general = false : sin++); msg = sin ? `Listo. ${sin} foto(s) no tienen serie, así que siguen en la galería (movelas a una serie para sacarlas).` : "Listo, ya no aparecen en la galería principal."; }
+    if (a === "ocultar" || a === "mostrar") { elegidas.forEach(f => f.mostrar = a === "mostrar"); msg = a === "ocultar" ? `${n} foto(s) ocultas.` : `${n} foto(s) visibles.`; }
+    if (a === "quitar") { ed.fotos = F.filter(f => !elegidas.has(f)); msg = `${n} foto(s) quitadas de la página.`; }
+    elegidas.clear(); if (a !== "ninguna") marcarSucio();
+    return pintarPanel(msg ? msg + " Tocá «Guardar y publicar» para confirmar." : "");
   }
-  if (t.id === "mover") {
-    const dest = $("moverA").value, n = elegidas.size, nom = (ed.series.find(s => s.id === dest) || {}).titulo || "la galería principal";
-    elegidas.forEach(f => f.serie = dest); elegidas.clear();
-    pintarPanel(`Se movieron ${n} foto(s) a «${nom}». Tocá «Guardar y publicar» para confirmar.`); return;
+  if (t.id === "edvolver") { editando = null; return pintarPanel(); }
+  if (t.id === "edant" || t.id === "edsig") { const v = vistaFotos(), k = v.findIndex(([x]) => x === editando), o = v[k + (t.id === "edsig" ? 1 : -1)]; if (o) editando = o[0]; return pintarPanel(); }
+  const po = t.closest("[data-pos]");
+  if (po) {
+    const f = editando, v = vistaFotos().map(([,i]) => i);
+    if (po.dataset.pos === "quitar") { ed.fotos.splice(F.indexOf(f), 1); editando = null; marcarSucio(); return pintarPanel("Foto quitada. Tocá «Guardar y publicar» para confirmar."); }
+    const destino = po.dataset.pos === "ini" ? v[0] : v[v.length-1];
+    F.splice(F.indexOf(f), 1); const d = po.dataset.pos === "ini" ? Math.min(destino, F.length) : Math.min(destino, F.length); F.splice(d, 0, f);
+    marcarSucio(); return pintarPanel(po.dataset.pos === "ini" ? "Movida al principio." : "Movida al final.");
   }
+  if (t.dataset.verserie) { pf = t.dataset.verserie; ptab = "fotos"; elegidas.clear(); return pintarPanel(); }
   // Cada serie nueva recibe un identificador provisorio único, para que asignarle fotos funcione antes de guardar.
-  if (t.id === "nuevaserie") { ed.series.push({id: "nueva-" + Date.now().toString(36), _nueva: true, titulo: "", anio: String(new Date().getFullYear()), texto: "", mostrar: true}); pintarPanel(""); const ins = $("pbody").querySelectorAll('[data-sk="titulo"]'); ins[ins.length-1].focus(); return; }
-  if (t.id === "sinretrato") { ed.retrato = ""; pintarPanel(""); return; }
+  if (t.id === "nuevaserie") { ed.series.push({id: "nueva-" + Date.now().toString(36), _nueva: true, titulo: "", anio: String(new Date().getFullYear()), texto: "", mostrar: true}); marcarSucio(); pintarPanel(); const ins = $("pbody").querySelectorAll('[data-sk="titulo"]'); ins[ins.length-1].focus(); return; }
+  if (t.id === "sinretrato") { ed.retrato = ""; marcarSucio(); return pintarPanel(); }
   const so = t.closest("button[data-sop]");
   if (so) {
     const i = +so.closest("[data-s]").dataset.s, S = ed.series;
     if (so.dataset.sop === "arriba" && i > 0) [S[i-1], S[i]] = [S[i], S[i-1]];
     if (so.dataset.sop === "abajo" && i < S.length-1) [S[i+1], S[i]] = [S[i], S[i+1]];
-    if (so.dataset.sop === "borrar") { const id = S[i].id; S.splice(i, 1); ed.fotos.forEach(f => { if (f.serie === id) f.serie = ""; }); }
+    if (so.dataset.sop === "borrar") { const id = S[i].id; S.splice(i, 1); ed.fotos.forEach(f => { if (f.serie === id) { f.serie = ""; f.general = false; } }); }
+    marcarSucio();
     return pintarPanel(so.dataset.sop === "borrar" ? "Serie borrada. Sus fotos pasaron a la galería principal." : "");
   }
-  const b = t.closest("button[data-op]"); if (!b) return;
-  const i = +b.closest(".fila").dataset.i, F = ed.fotos;
-  const vecinos = [...$("pbody").querySelectorAll(".fila[data-i]")].map(x => +x.dataset.i), k = vecinos.indexOf(i);
-  const swap = j => { if (j !== undefined) [F[i], F[j]] = [F[j], F[i]]; };
-  if (b.dataset.op === "arriba") swap(vecinos[k-1]);
-  if (b.dataset.op === "abajo") swap(vecinos[k+1]);
-  if (b.dataset.op === "borrar") F.splice(i, 1);
-  pintarPanel("");
 });
 ["dragover","dragleave","drop"].forEach(ev => $("pbody").addEventListener(ev, e => {
-  const z = e.target.closest("#subir"); if (!z) return;
-  e.preventDefault(); z.classList.toggle("sobre", ev === "dragover");
+  if (ptab !== "fotos" || !e.dataTransfer || ![...e.dataTransfer.types].includes("Files")) return;
+  e.preventDefault(); $("pbody").classList.toggle("sobre", ev === "dragover");
   if (ev === "drop") agregar(e.dataTransfer.files);
 }));
 
@@ -614,14 +704,16 @@ async function agregar(files){
     try {
       const big = await achicar(file, demo ? 1400 : 2400, demo ? .8 : .85), th = await achicar(file, 900, .8);
       pend.set(big.url, {full: big.blob, thumb: th.blob, nombre: `${Date.now()}-${base(file.name)}`});
-      ed.fotos.push({imagen: big.url, miniatura: th.url, titulo: "", serie, lugar: "", anio: "", destacada: !ed.fotos.some(f => f.destacada), mostrar: true, w: big.w, h: big.h});
+      ed.fotos.push({imagen: big.url, miniatura: th.url, titulo: "", serie, general: false, lugar: "", anio: "", destacada: !ed.fotos.some(f => f.destacada), mostrar: true, w: big.w, h: big.h});
+      $("pestado").textContent = `Procesando… ${ed.fotos.length} fotos en total`;
     } catch (e) { $("pestado").textContent = e.message; }
   }
+  $("pbody").classList.remove("sobre"); marcarSucio();
   pintarPanel("Fotos agregadas al final. Tocá «Guardar y publicar» para confirmar.");
 }
 async function cambiarRetrato(file){
   if (!file) return;
-  try { const r = await achicar(file, demo ? 900 : 1600, .85); pend.set(r.url, {full: r.blob, nombre: `retrato-${Date.now()}`}); ed.retrato = r.url; pintarPanel("Retrato cargado. Tocá «Guardar y publicar» para confirmar."); }
+  try { const r = await achicar(file, demo ? 900 : 1600, .85); pend.set(r.url, {full: r.blob, nombre: `retrato-${Date.now()}`}); ed.retrato = r.url; marcarSucio(); pintarPanel("Retrato cargado. Tocá «Guardar y publicar» para confirmar."); }
   catch (e) { pintarPanel(e.message, true); }
 }
 
@@ -654,7 +746,7 @@ async function guardar(){
     prepararIds(ed);
     if (demo) {
       if (!grabarLS(DEMO_KEY, ed)) throw new Error("Este navegador no tiene lugar para tantas fotos de prueba. En la página publicada no existe este límite.");
-      datos = clone(ed); renderComun(); ruta(); pintarPanel("Guardado en este navegador (demostración).");
+      marcarSucio(false); datos = clone(ed); renderComun(); ruta(); pintarPanel("Guardado en este navegador (demostración).");
       return;
     }
     const portadaAntes = (datos.fotos || []).find(f => f.destacada)?.imagen;
@@ -680,7 +772,7 @@ async function guardar(){
     $("pestado").textContent = "Guardando cambios…";
     const r = await api("contenido.json", {method: "PUT", body: JSON.stringify({message: "Actualizar portfolio", content: b64bytes(new TextEncoder().encode(JSON.stringify(ed, null, 2))), sha, branch: gh.branch})});
     sha = r.content.sha; datos = clone(ed); renderComun(); ruta();
-    pintarPanel("Publicado. La página pública se actualiza en 1 o 2 minutos.");
+    marcarSucio(false); pintarPanel("Publicado. La página pública se actualiza en 1 o 2 minutos.");
   } catch (e) { pintarPanel(e.message, true); }
   finally { btn.disabled = false; }
 }
