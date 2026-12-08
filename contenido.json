@@ -47,6 +47,19 @@
       "general": true
     },
     {
+      "imagen": "fotos/1796771497867-dsc03867.jpg",
+      "miniatura": "fotos/mini/1796771497867-dsc03867.jpg",
+      "titulo": "Eminencia.",
+      "serie": "huntr-en-el-maquinal",
+      "general": true,
+      "lugar": "El Maquinal",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2048,
+      "h": 1365
+    },
+    {
       "imagen": "fotos/1796766916542-dsc05083.jpg",
       "miniatura": "fotos/mini/1796766916542-dsc05083.jpg",
       "titulo": "",
@@ -60,6 +73,19 @@
       "general": true
     },
     {
+      "imagen": "fotos/1796771498650-dsc04061.jpg",
+      "miniatura": "fotos/mini/1796771498650-dsc04061.jpg",
+      "titulo": "",
+      "serie": "huntr-en-el-maquinal",
+      "general": true,
+      "lugar": "",
+      "anio": "",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2048,
+      "h": 1365
+    },
+    {
       "imagen": "fotos/1796766928141-dsc05305.jpg",
       "miniatura": "fotos/mini/1796766928141-dsc05305.jpg",
       "titulo": "",
@@ -71,6 +97,45 @@
       "w": 2400,
       "h": 1826,
       "general": true
+    },
+    {
+      "imagen": "fotos/1796768009464-untitled-233-4.jpg",
+      "miniatura": "fotos/mini/1796768009464-untitled-233-4.jpg",
+      "titulo": "",
+      "serie": "marttein-en-ciudad-de-gatos",
+      "lugar": "Ciudad de gatos",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2048,
+      "h": 1347,
+      "general": false
+    },
+    {
+      "imagen": "fotos/1796768009748-tres-dos-uno.jpg",
+      "miniatura": "fotos/mini/1796768009748-tres-dos-uno.jpg",
+      "titulo": "",
+      "serie": "marttein-en-ciudad-de-gatos",
+      "lugar": "Ciudad de gatos",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 1353,
+      "h": 2048,
+      "general": false
+    },
+    {
+      "imagen": "fotos/1796771497650-dsc03832.jpg",
+      "miniatura": "fotos/mini/1796771497650-dsc03832.jpg",
+      "titulo": "",
+      "serie": "huntr-en-el-maquinal",
+      "general": true,
+      "lugar": "El Maquinal",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2048,
+      "h": 1365
     },
     {
       "imagen": "fotos/1796768010083-tres-dos-uno-2.jpg",
@@ -99,28 +164,15 @@
       "general": true
     },
     {
-      "imagen": "fotos/1796768009464-untitled-233-4.jpg",
-      "miniatura": "fotos/mini/1796768009464-untitled-233-4.jpg",
+      "imagen": "fotos/1796768015564-untitled-2-2.jpg",
+      "miniatura": "fotos/mini/1796768015564-untitled-2-2.jpg",
       "titulo": "",
       "serie": "marttein-en-ciudad-de-gatos",
       "lugar": "Ciudad de gatos",
       "anio": "2026",
       "destacada": false,
       "mostrar": true,
-      "w": 2048,
-      "h": 1347,
-      "general": false
-    },
-    {
-      "imagen": "fotos/1796768009748-tres-dos-uno.jpg",
-      "miniatura": "fotos/mini/1796768009748-tres-dos-uno.jpg",
-      "titulo": "",
-      "serie": "marttein-en-ciudad-de-gatos",
-      "lugar": "Ciudad de gatos",
-      "anio": "2026",
-      "destacada": false,
-      "mostrar": true,
-      "w": 1353,
+      "w": 1290,
       "h": 2048,
       "general": false
     },
@@ -162,57 +214,6 @@
       "w": 1600,
       "h": 2400,
       "general": true
-    },
-    {
-      "imagen": "fotos/1796768015564-untitled-2-2.jpg",
-      "miniatura": "fotos/mini/1796768015564-untitled-2-2.jpg",
-      "titulo": "",
-      "serie": "marttein-en-ciudad-de-gatos",
-      "lugar": "Ciudad de gatos",
-      "anio": "2026",
-      "destacada": false,
-      "mostrar": true,
-      "w": 1290,
-      "h": 2048,
-      "general": true
-    },
-    {
-      "imagen": "fotos/1796768011264-ultima.jpg",
-      "miniatura": "fotos/mini/1796768011264-ultima.jpg",
-      "titulo": "",
-      "serie": "marttein-en-ciudad-de-gatos",
-      "lugar": "Ciudad de gatos",
-      "anio": "2026",
-      "destacada": false,
-      "mostrar": true,
-      "w": 1347,
-      "h": 2048,
-      "general": true
-    },
-    {
-      "imagen": "fotos/1796768015814-untitled-3.jpg",
-      "miniatura": "fotos/mini/1796768015814-untitled-3.jpg",
-      "titulo": "",
-      "serie": "marttein-en-ciudad-de-gatos",
-      "lugar": "Ciudad de gatos",
-      "anio": "2026",
-      "destacada": false,
-      "mostrar": true,
-      "w": 1448,
-      "h": 2048,
-      "general": true
-    },
-    {
-      "imagen": "fotos/1796768358796-dsc02894.jpg",
-      "miniatura": "fotos/mini/1796768358796-dsc02894.jpg",
-      "titulo": "",
-      "serie": "",
-      "lugar": "",
-      "anio": "",
-      "destacada": false,
-      "mostrar": true,
-      "w": 2123,
-      "h": 2400
     },
     {
       "imagen": "fotos/1796768346079-dsc03082.jpg",
@@ -311,15 +312,15 @@
       "h": 2400
     },
     {
-      "imagen": "fotos/1796768015964-untitled-3-2.jpg",
-      "miniatura": "fotos/mini/1796768015964-untitled-3-2.jpg",
+      "imagen": "fotos/1796768011264-ultima.jpg",
+      "miniatura": "fotos/mini/1796768011264-ultima.jpg",
       "titulo": "",
       "serie": "marttein-en-ciudad-de-gatos",
       "lugar": "Ciudad de gatos",
       "anio": "2026",
       "destacada": false,
       "mostrar": true,
-      "w": 1258,
+      "w": 1347,
       "h": 2048,
       "general": true
     },
@@ -348,16 +349,16 @@
       "h": 1600
     },
     {
-      "imagen": "fotos/1796768016116-untitled-23.jpg",
-      "miniatura": "fotos/mini/1796768016116-untitled-23.jpg",
+      "imagen": "fotos/1796768015814-untitled-3.jpg",
+      "miniatura": "fotos/mini/1796768015814-untitled-3.jpg",
       "titulo": "",
       "serie": "marttein-en-ciudad-de-gatos",
       "lugar": "Ciudad de gatos",
       "anio": "2026",
       "destacada": false,
       "mostrar": true,
-      "w": 2048,
-      "h": 1501,
+      "w": 1448,
+      "h": 2048,
       "general": true
     },
     {
@@ -433,17 +434,16 @@
       "h": 2400
     },
     {
-      "imagen": "fotos/1796771251887-dsc03477.jpg",
-      "miniatura": "fotos/mini/1796771251887-dsc03477.jpg",
+      "imagen": "fotos/1796768358796-dsc02894.jpg",
+      "miniatura": "fotos/mini/1796768358796-dsc02894.jpg",
       "titulo": "",
-      "serie": "festival-marti-unlp",
-      "general": true,
-      "lugar": "UNLP Bellas Artes",
-      "anio": "2026",
+      "serie": "",
+      "lugar": "",
+      "anio": "",
       "destacada": false,
       "mostrar": true,
-      "w": 2400,
-      "h": 1600
+      "w": 2123,
+      "h": 2400
     },
     {
       "imagen": "fotos/1796768371211-dsc02946.jpg",
@@ -530,43 +530,43 @@
       "h": 1600
     },
     {
-      "imagen": "fotos/1796771497867-dsc03867.jpg",
-      "miniatura": "fotos/mini/1796771497867-dsc03867.jpg",
-      "titulo": "Eminencia.",
-      "serie": "huntr-en-el-maquinal",
-      "general": true,
-      "lugar": "El Maquinal",
+      "imagen": "fotos/1796768015964-untitled-3-2.jpg",
+      "miniatura": "fotos/mini/1796768015964-untitled-3-2.jpg",
+      "titulo": "",
+      "serie": "marttein-en-ciudad-de-gatos",
+      "lugar": "Ciudad de gatos",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 1258,
+      "h": 2048,
+      "general": true
+    },
+    {
+      "imagen": "fotos/1796768016116-untitled-23.jpg",
+      "miniatura": "fotos/mini/1796768016116-untitled-23.jpg",
+      "titulo": "",
+      "serie": "marttein-en-ciudad-de-gatos",
+      "lugar": "Ciudad de gatos",
       "anio": "2026",
       "destacada": false,
       "mostrar": true,
       "w": 2048,
-      "h": 1365
+      "h": 1501,
+      "general": true
     },
     {
-      "imagen": "fotos/1796771497650-dsc03832.jpg",
-      "miniatura": "fotos/mini/1796771497650-dsc03832.jpg",
+      "imagen": "fotos/1796771251887-dsc03477.jpg",
+      "miniatura": "fotos/mini/1796771251887-dsc03477.jpg",
       "titulo": "",
-      "serie": "huntr-en-el-maquinal",
+      "serie": "festival-marti-unlp",
       "general": true,
-      "lugar": "El Maquinal",
+      "lugar": "UNLP Bellas Artes",
       "anio": "2026",
       "destacada": false,
       "mostrar": true,
-      "w": 2048,
-      "h": 1365
-    },
-    {
-      "imagen": "fotos/1796771498650-dsc04061.jpg",
-      "miniatura": "fotos/mini/1796771498650-dsc04061.jpg",
-      "titulo": "",
-      "serie": "huntr-en-el-maquinal",
-      "general": true,
-      "lugar": "",
-      "anio": "",
-      "destacada": false,
-      "mostrar": true,
-      "w": 2048,
-      "h": 1365
+      "w": 2400,
+      "h": 1600
     },
     {
       "imagen": "fotos/1796771498867-dsc04077.jpg",
