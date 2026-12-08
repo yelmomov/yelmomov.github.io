@@ -30,49 +30,53 @@
       "imagen": "fotos/1796766916542-dsc05083.jpg",
       "miniatura": "fotos/mini/1796766916542-dsc05083.jpg",
       "titulo": "",
-      "serie": "",
+      "serie": "marttein-en-ciudad-de-gatos",
       "lugar": "Ciudad de Gatos",
       "anio": "2026",
       "destacada": false,
       "mostrar": true,
       "w": 2400,
-      "h": 1600
+      "h": 1600,
+      "general": true
     },
     {
       "imagen": "fotos/1796766917642-dsc05168.jpg",
       "miniatura": "fotos/mini/1796766917642-dsc05168.jpg",
       "titulo": "",
-      "serie": "",
+      "serie": "marttein-en-ciudad-de-gatos",
       "lugar": "Ciudad de Gatos",
       "anio": "2026",
       "destacada": true,
       "mostrar": true,
       "w": 2400,
-      "h": 1600
+      "h": 1600,
+      "general": true
     },
     {
       "imagen": "fotos/1796766928141-dsc05305.jpg",
       "miniatura": "fotos/mini/1796766928141-dsc05305.jpg",
       "titulo": "",
-      "serie": "",
+      "serie": "marttein-en-ciudad-de-gatos",
       "lugar": "Ciudad de Gatos",
       "anio": "2026",
       "destacada": false,
       "mostrar": true,
       "w": 2400,
-      "h": 1826
+      "h": 1826,
+      "general": true
     },
     {
       "imagen": "fotos/1796766938307-dsc05426.jpg",
       "miniatura": "fotos/mini/1796766938307-dsc05426.jpg",
       "titulo": "",
-      "serie": "",
+      "serie": "marttein-en-ciudad-de-gatos",
       "lugar": "Ciudad de Gatos",
       "anio": "2026",
       "destacada": false,
       "mostrar": true,
       "w": 2400,
-      "h": 1600
+      "h": 1600,
+      "general": true
     },
     {
       "imagen": "fotos/1796768009184-untitled-233-3.jpg",
@@ -84,7 +88,8 @@
       "destacada": false,
       "mostrar": true,
       "w": 2048,
-      "h": 1347
+      "h": 1347,
+      "general": true
     },
     {
       "imagen": "fotos/1796768009464-untitled-233-4.jpg",
@@ -96,7 +101,8 @@
       "destacada": false,
       "mostrar": true,
       "w": 2048,
-      "h": 1347
+      "h": 1347,
+      "general": false
     },
     {
       "imagen": "fotos/1796768009748-tres-dos-uno.jpg",
@@ -108,7 +114,8 @@
       "destacada": false,
       "mostrar": true,
       "w": 1353,
-      "h": 2048
+      "h": 2048,
+      "general": false
     },
     {
       "imagen": "fotos/1796768010083-tres-dos-uno-2.jpg",
@@ -120,7 +127,8 @@
       "destacada": false,
       "mostrar": true,
       "w": 1353,
-      "h": 2048
+      "h": 2048,
+      "general": true
     },
     {
       "imagen": "fotos/1796768011264-ultima.jpg",
@@ -132,7 +140,8 @@
       "destacada": false,
       "mostrar": true,
       "w": 1347,
-      "h": 2048
+      "h": 2048,
+      "general": true
     },
     {
       "imagen": "fotos/1796768013414-untitled-2.jpg",
@@ -144,7 +153,8 @@
       "destacada": false,
       "mostrar": true,
       "w": 1423,
-      "h": 2048
+      "h": 2048,
+      "general": true
     },
     {
       "imagen": "fotos/1796768015564-untitled-2-2.jpg",
@@ -156,19 +166,21 @@
       "destacada": false,
       "mostrar": true,
       "w": 1290,
-      "h": 2048
+      "h": 2048,
+      "general": true
     },
     {
       "imagen": "fotos/1796768015814-untitled-3.jpg",
       "miniatura": "fotos/mini/1796768015814-untitled-3.jpg",
       "titulo": "",
-      "serie": "",
+      "serie": "marttein-en-ciudad-de-gatos",
       "lugar": "Ciudad de gatos",
       "anio": "2026",
       "destacada": false,
       "mostrar": true,
       "w": 1448,
-      "h": 2048
+      "h": 2048,
+      "general": true
     },
     {
       "imagen": "fotos/1796768015964-untitled-3-2.jpg",
@@ -180,7 +192,8 @@
       "destacada": false,
       "mostrar": true,
       "w": 1258,
-      "h": 2048
+      "h": 2048,
+      "general": true
     },
     {
       "imagen": "fotos/1796768016116-untitled-23.jpg",
@@ -192,7 +205,21 @@
       "destacada": false,
       "mostrar": true,
       "w": 2048,
-      "h": 1501
+      "h": 1501,
+      "general": true
+    },
+    {
+      "imagen": "fotos/1796771251887-dsc03477.jpg",
+      "miniatura": "fotos/mini/1796771251887-dsc03477.jpg",
+      "titulo": "",
+      "serie": "festival-marti-unlp",
+      "general": false,
+      "lugar": "",
+      "anio": "",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2400,
+      "h": 1600
     },
     {
       "imagen": "fotos/1796768346079-dsc03082.jpg",
@@ -291,18 +318,6 @@
       "h": 2400
     },
     {
-      "imagen": "fotos/1796768354695-dsc03385.jpg",
-      "miniatura": "fotos/mini/1796768354695-dsc03385.jpg",
-      "titulo": "",
-      "serie": "festival-marti-unlp",
-      "lugar": "",
-      "anio": "",
-      "destacada": false,
-      "mostrar": true,
-      "w": 1694,
-      "h": 2400
-    },
-    {
       "imagen": "fotos/1796768355695-dsc03477.jpg",
       "miniatura": "fotos/mini/1796768355695-dsc03477.jpg",
       "titulo": "",
@@ -315,20 +330,20 @@
       "h": 1600
     },
     {
-      "imagen": "fotos/1796768356740-dsc03479.jpg",
-      "miniatura": "fotos/mini/1796768356740-dsc03479.jpg",
+      "imagen": "fotos/1796768354695-dsc03385.jpg",
+      "miniatura": "fotos/mini/1796768354695-dsc03385.jpg",
       "titulo": "",
       "serie": "festival-marti-unlp",
       "lugar": "",
       "anio": "",
       "destacada": false,
       "mostrar": true,
-      "w": 2400,
-      "h": 1600
+      "w": 1694,
+      "h": 2400
     },
     {
-      "imagen": "fotos/1796768357722-dsc03505.jpg",
-      "miniatura": "fotos/mini/1796768357722-dsc03505.jpg",
+      "imagen": "fotos/1796768356740-dsc03479.jpg",
+      "miniatura": "fotos/mini/1796768356740-dsc03479.jpg",
       "titulo": "",
       "serie": "festival-marti-unlp",
       "lugar": "",
@@ -349,6 +364,18 @@
       "mostrar": true,
       "w": 2123,
       "h": 2400
+    },
+    {
+      "imagen": "fotos/1796768357722-dsc03505.jpg",
+      "miniatura": "fotos/mini/1796768357722-dsc03505.jpg",
+      "titulo": "",
+      "serie": "festival-marti-unlp",
+      "lugar": "",
+      "anio": "",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2400,
+      "h": 1600
     },
     {
       "imagen": "fotos/1796768359345-dsc02897.jpg",
