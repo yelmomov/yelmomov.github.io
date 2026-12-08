@@ -203,6 +203,19 @@
       "general": true
     },
     {
+      "imagen": "fotos/1796771251887-dsc03477.jpg",
+      "miniatura": "fotos/mini/1796771251887-dsc03477.jpg",
+      "titulo": "",
+      "serie": "festival-marti-unlp",
+      "general": true,
+      "lugar": "UNLP Bellas Artes",
+      "anio": "2026",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2400,
+      "h": 1600
+    },
+    {
       "imagen": "fotos/1796768368279-dsc02921.jpg",
       "miniatura": "fotos/mini/1796768368279-dsc02921.jpg",
       "titulo": "",
@@ -300,18 +313,6 @@
       "h": 1600
     },
     {
-      "imagen": "fotos/1796768353962-dsc03342.jpg",
-      "miniatura": "fotos/mini/1796768353962-dsc03342.jpg",
-      "titulo": "",
-      "serie": "festival-marti-unlp",
-      "lugar": "",
-      "anio": "",
-      "destacada": false,
-      "mostrar": true,
-      "w": 1600,
-      "h": 2400
-    },
-    {
       "imagen": "fotos/1796768011264-ultima.jpg",
       "miniatura": "fotos/mini/1796768011264-ultima.jpg",
       "titulo": "",
@@ -323,6 +324,18 @@
       "w": 1347,
       "h": 2048,
       "general": true
+    },
+    {
+      "imagen": "fotos/1796768353962-dsc03342.jpg",
+      "miniatura": "fotos/mini/1796768353962-dsc03342.jpg",
+      "titulo": "",
+      "serie": "festival-marti-unlp",
+      "lugar": "",
+      "anio": "",
+      "destacada": false,
+      "mostrar": true,
+      "w": 1600,
+      "h": 2400
     },
     {
       "imagen": "fotos/1796768354695-dsc03385.jpg",
@@ -337,18 +350,6 @@
       "h": 2400
     },
     {
-      "imagen": "fotos/1796768356740-dsc03479.jpg",
-      "miniatura": "fotos/mini/1796768356740-dsc03479.jpg",
-      "titulo": "",
-      "serie": "festival-marti-unlp",
-      "lugar": "",
-      "anio": "",
-      "destacada": false,
-      "mostrar": true,
-      "w": 2400,
-      "h": 1600
-    },
-    {
       "imagen": "fotos/1796768015814-untitled-3.jpg",
       "miniatura": "fotos/mini/1796768015814-untitled-3.jpg",
       "titulo": "",
@@ -360,6 +361,18 @@
       "w": 1448,
       "h": 2048,
       "general": true
+    },
+    {
+      "imagen": "fotos/1796768356740-dsc03479.jpg",
+      "miniatura": "fotos/mini/1796768356740-dsc03479.jpg",
+      "titulo": "",
+      "serie": "festival-marti-unlp",
+      "lugar": "",
+      "anio": "",
+      "destacada": false,
+      "mostrar": true,
+      "w": 2400,
+      "h": 1600
     },
     {
       "imagen": "fotos/1796768357722-dsc03505.jpg",
@@ -422,18 +435,6 @@
       "h": 1600
     },
     {
-      "imagen": "fotos/1796768365328-dsc02914.jpg",
-      "miniatura": "fotos/mini/1796768365328-dsc02914.jpg",
-      "titulo": "",
-      "serie": "festival-marti-unlp",
-      "lugar": "",
-      "anio": "",
-      "destacada": false,
-      "mostrar": true,
-      "w": 1600,
-      "h": 2400
-    },
-    {
       "imagen": "fotos/1796768358796-dsc02894.jpg",
       "miniatura": "fotos/mini/1796768358796-dsc02894.jpg",
       "titulo": "",
@@ -443,6 +444,18 @@
       "destacada": false,
       "mostrar": true,
       "w": 2123,
+      "h": 2400
+    },
+    {
+      "imagen": "fotos/1796768365328-dsc02914.jpg",
+      "miniatura": "fotos/mini/1796768365328-dsc02914.jpg",
+      "titulo": "",
+      "serie": "festival-marti-unlp",
+      "lugar": "",
+      "anio": "",
+      "destacada": false,
+      "mostrar": true,
+      "w": 1600,
       "h": 2400
     },
     {
@@ -518,18 +531,6 @@
       "h": 1600
     },
     {
-      "imagen": "fotos/1796768380783-dsc03067.jpg",
-      "miniatura": "fotos/mini/1796768380783-dsc03067.jpg",
-      "titulo": "",
-      "serie": "festival-marti-unlp",
-      "lugar": "",
-      "anio": "",
-      "destacada": false,
-      "mostrar": true,
-      "w": 2400,
-      "h": 1600
-    },
-    {
       "imagen": "fotos/1796768015964-untitled-3-2.jpg",
       "miniatura": "fotos/mini/1796768015964-untitled-3-2.jpg",
       "titulo": "",
@@ -556,13 +557,12 @@
       "general": true
     },
     {
-      "imagen": "fotos/1796771251887-dsc03477.jpg",
-      "miniatura": "fotos/mini/1796771251887-dsc03477.jpg",
+      "imagen": "fotos/1796768380783-dsc03067.jpg",
+      "miniatura": "fotos/mini/1796768380783-dsc03067.jpg",
       "titulo": "",
       "serie": "festival-marti-unlp",
-      "general": true,
-      "lugar": "UNLP Bellas Artes",
-      "anio": "2026",
+      "lugar": "",
+      "anio": "",
       "destacada": false,
       "mostrar": true,
       "w": 2400,
