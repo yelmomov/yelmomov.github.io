@@ -421,6 +421,7 @@ $("lb").addEventListener("touchend", e => { if (x0 === null) return; const dx = 
 // ---------- Panel de administración (se abre con #admin al final de la dirección) ----------
 // Publicada en GitHub Pages guarda en el repositorio; en la vista previa, solo en este navegador.
 let ed = null, gh = null, sha = null, pf = "";
+const elegidas = new Set(); // fotos marcadas para mover de a varias
 const pend = new Map(); // imagen temporal -> {full, thumb, nombre}
 
 function ghCfg(){
@@ -435,7 +436,7 @@ function ghCfg(){
 }
 function normalizar(d){ d.fotos = d.fotos || []; d.series = d.series || []; return d; }
 function abrirPanel(){
-  ed = normalizar(clone(datos)); gh = ghCfg();
+  ed = normalizar(clone(datos)); gh = ghCfg(); elegidas.clear();
   $("panel").classList.add("on"); document.body.style.overflow = "hidden";
   if (demo) return pintarPanel("");
   if (!(gh.owner && gh.repo && gh.token)) return pintarConexion();
@@ -469,7 +470,7 @@ async function cargarDesdeGitHub(){
   $("pbody").innerHTML = `<p class="estado">Cargando…</p>`;
   try {
     const j = await api(`contenido.json?ref=${encodeURIComponent(gh.branch)}`);
-    sha = j.sha; ed = normalizar(JSON.parse(unb64(j.content)));
+    sha = j.sha; ed = normalizar(JSON.parse(unb64(j.content))); elegidas.clear();
     pintarPanel("");
   } catch (e) { pintarConexion(e.message); }
 }
@@ -498,6 +499,7 @@ function pintarPanel(msg, err){
     <h3 id="p-fotos">Fotos</h3>
     <label class="campo">Ver en el panel<select id="pfiltro"><option value="">Todas (${ed.fotos.length})</option>${S.map(s => `<option value="${esc(s.id)}"${pf === s.id ? " selected" : ""}>${esc(s.titulo || "Serie sin título")} (${ed.fotos.filter(f => f.serie === s.id).length})</option>`).join("")}<option value="_sin"${pf === "_sin" ? " selected" : ""}>Galería principal</option></select></label>
     <label class="subir" id="subir">Arrastrá fotos acá o tocá para elegirlas<br><small>${pf && pf !== "_sin" ? `Se agregan a «${esc(nombreS(pf))}». ` : ""}Se achican automáticamente para la web</small><input type="file" id="archivos" accept="image/jpeg,image/png,image/webp" multiple></label>
+    ${idx.length ? `<div class="checks" style="margin:10px 0 4px;align-items:center"><button class="btn" id="elegirtodas">${idx.every(([f]) => elegidas.has(f)) ? "Desmarcar todas" : "Elegir todas las de esta vista"}</button>${elegidas.size ? `<span>${elegidas.size} elegida(s) → mover a</span><select id="moverA" class="btn" aria-label="Mover a">${optS("")}</select><button class="btn pri" id="mover">Mover</button>` : `<span class="nota" style="margin:0">Marcá «Elegir» en varias fotos para moverlas juntas a una serie.</span>`}</div>` : ""}
     ${idx.map(([f,i], k) => `
       <div class="fila${f.mostrar === false ? " oculta" : ""}" data-i="${i}">
         <img src="${esc(f.miniatura || f.imagen)}" alt="">
@@ -505,7 +507,7 @@ function pintarPanel(msg, err){
           <select data-k="serie" aria-label="Serie">${optS(f.serie)}</select>
           <input data-k="titulo" value="${esc(f.titulo||"")}" placeholder="Título (opcional)" aria-label="Título">
           <div class="dos"><input data-k="lugar" value="${esc(f.lugar||"")}" placeholder="Lugar" aria-label="Lugar"><input data-k="anio" value="${esc(f.anio||"")}" placeholder="Año" aria-label="Año"></div>
-          <div class="checks"><label><input type="checkbox" data-k="mostrar"${f.mostrar !== false ? " checked" : ""}> Mostrar</label><label><input type="radio" name="dest" data-k="destacada"${f.destacada ? " checked" : ""}> Foto de portada del sitio</label></div>
+          <div class="checks"><label><input type="checkbox" data-k="sel"${elegidas.has(f) ? " checked" : ""}> Elegir</label><label><input type="checkbox" data-k="mostrar"${f.mostrar !== false ? " checked" : ""}> Mostrar</label><label><input type="radio" name="dest" data-k="destacada"${f.destacada ? " checked" : ""}> Foto de portada del sitio</label></div>
         </div>
         <div class="ops"><button class="btn" data-op="arriba" aria-label="Subir en el orden"${k === 0 ? " disabled" : ""}>↑</button><button class="btn" data-op="abajo" aria-label="Bajar en el orden"${k === idx.length-1 ? " disabled" : ""}>↓</button><button class="btn" data-op="borrar" aria-label="Quitar foto">×</button></div>
       </div>`).join("") || `<p class="nota">No hay fotos en esta vista.</p>`}
@@ -542,6 +544,7 @@ $("pbody").addEventListener("input", e => {
   const f = ed.fotos[+fila.dataset.i], k = t.dataset.k;
   if (["titulo","lugar","anio","serie"].includes(k)) f[k] = t.value;
   if (k === "mostrar") { f.mostrar = t.checked; fila.classList.toggle("oculta", !t.checked); }
+  if (k === "sel") { if (t.checked) elegidas.add(f); else elegidas.delete(f); }
   if (k === "destacada") ed.fotos.forEach((x,j) => x.destacada = j === +fila.dataset.i);
 });
 $("pbody").addEventListener("change", e => {
@@ -549,11 +552,21 @@ $("pbody").addEventListener("change", e => {
   if (t.id === "pfiltro") { pf = t.value; pintarPanel(""); }
   else if (t.id === "archivos") agregar(t.files);
   else if (t.id === "aretrato") cambiarRetrato(t.files[0]);
-  else if (t.dataset.sk === "titulo" || t.dataset.k === "serie") pintarPanel("");
+  else if (t.dataset.sk === "titulo" || t.dataset.k === "serie" || t.dataset.k === "sel") pintarPanel("");
 });
 $("pbody").addEventListener("click", e => {
   const t = e.target;
-  if (t.id === "nuevaserie") { ed.series.push({id: "", titulo: "", anio: String(new Date().getFullYear()), texto: "", mostrar: true}); pintarPanel(""); const ins = $("pbody").querySelectorAll('[data-sk="titulo"]'); ins[ins.length-1].focus(); return; }
+  if (t.id === "elegirtodas") {
+    const vis = [...$("pbody").querySelectorAll(".fila[data-i]")].map(x => ed.fotos[+x.dataset.i]);
+    const todas = vis.every(f => elegidas.has(f)); vis.forEach(f => todas ? elegidas.delete(f) : elegidas.add(f)); pintarPanel(""); return;
+  }
+  if (t.id === "mover") {
+    const dest = $("moverA").value, n = elegidas.size, nom = (ed.series.find(s => s.id === dest) || {}).titulo || "la galería principal";
+    elegidas.forEach(f => f.serie = dest); elegidas.clear();
+    pintarPanel(`Se movieron ${n} foto(s) a «${nom}». Tocá «Guardar y publicar» para confirmar.`); return;
+  }
+  // Cada serie nueva recibe un identificador provisorio único, para que asignarle fotos funcione antes de guardar.
+  if (t.id === "nuevaserie") { ed.series.push({id: "nueva-" + Date.now().toString(36), _nueva: true, titulo: "", anio: String(new Date().getFullYear()), texto: "", mostrar: true}); pintarPanel(""); const ins = $("pbody").querySelectorAll('[data-sk="titulo"]'); ins[ins.length-1].focus(); return; }
   if (t.id === "sinretrato") { ed.retrato = ""; pintarPanel(""); return; }
   const so = t.closest("button[data-sop]");
   if (so) {
@@ -614,11 +627,13 @@ async function cambiarRetrato(file){
 
 // Antes de guardar: las series nuevas reciben un identificador a partir de su título (se usa en los links).
 function prepararIds(d){
-  const usados = new Set(["galeria", ...d.series.filter(s => s.id).map(s => s.id)]);
+  const usados = new Set(["galeria", ...d.series.filter(s => s.id && !s._nueva).map(s => s.id)]);
   d.series.forEach(s => {
-    if (s.id) return;
+    if (s.id && !s._nueva) return;
+    const viejo = s.id;
     let id = slug(s.titulo) || "serie", n = 2; while (usados.has(id)) id = `${slug(s.titulo) || "serie"}-${n++}`;
-    usados.add(id); s.id = id;
+    usados.add(id); s.id = id; delete s._nueva;
+    if (viejo) d.fotos.forEach(f => { if (f.serie === viejo) f.serie = id; });
   });
 }
 // Imagen para compartir (1200×630) a partir de la foto de portada.
