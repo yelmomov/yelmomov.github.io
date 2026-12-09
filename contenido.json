@@ -12,9 +12,9 @@
   "series": [
     {
       "id": "marttein-en-ciudad-de-gatos",
-      "titulo": "Marttein En Ciudad de Gatos",
+      "titulo": "Marttein en Ciudad de Gatos",
       "anio": "2026",
-      "texto": "",
+      "texto": "Una serie super energética de Marttein en el festiaire por los diez años de Ciudad de Gatos <3",
       "mostrar": true
     },
     {
@@ -28,7 +28,7 @@
       "id": "festival-marti-unlp",
       "titulo": "Festival Martí UNLP",
       "anio": "2026",
-      "texto": "Festival realizado por Martí en la Facultad de bellas artes.",
+      "texto": "Festival realizado por Martí en la Facultad de bellas artes",
       "mostrar": true
     }
   ],
