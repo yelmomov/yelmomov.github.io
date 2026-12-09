@@ -54,6 +54,7 @@ h2{font-weight:800;font-size:clamp(28px,3.4vw,44px);line-height:1.05}
 /* Índice de series */
 .indice{padding-block:clamp(48px,7vw,104px)}
 .indice h2{margin-bottom:28px}
+.sel-t{font-weight:800;font-size:clamp(22px,2.4vw,30px);line-height:1.1;margin:0 0 20px;border-top:1px solid var(--line);padding-top:clamp(24px,3vw,40px)}
 .tray:empty{display:none}
 .series{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:40px 20px}
 .card{text-decoration:none;display:block}
@@ -211,6 +212,7 @@ textarea{resize:vertical;line-height:1.45}
     <p class="aviso" id="aviso" hidden>Vista previa: las fotos son de ejemplo.</p>
     <h2>Trabajo</h2>
     <div class="series" id="series"></div>
+    <h3 class="sel-t" id="galt" hidden>Selección</h3>
     <div class="mosaico" id="galeria"></div>
   </section>
 </main>
@@ -347,6 +349,7 @@ function renderInicio(){
     const fs = fotosDe(s.id), t = fs[0];
     return `<a class="card" href="#serie-${esc(s.id)}"><div class="tapa"><img src="${esc(t.miniatura || t.imagen)}" alt="" loading="lazy"></div><h3>${esc(s.titulo)}</h3><p>${[s.anio, fs.length + (fs.length === 1 ? " foto" : " fotos")].filter(Boolean).map(esc).join(" · ")}</p></a>`;
   }).join("") : "";
+  $("galt").hidden = !(ss.length && gal.length);
   pintarMosaico($("galeria"), gal);
   if (!ss.length && !gal.length) $("galeria").innerHTML = `<p class="nota">Todavía no hay fotos publicadas.</p>`;
 }
