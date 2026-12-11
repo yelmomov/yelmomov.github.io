@@ -105,15 +105,30 @@ function draw(){
  if(key==='recitales')add(tabs,'small','Para cambiar una portada, abrí la foto en su recital.');
  if(key==='all')add(tabs,'small','Las fotos sin galería no aparecen en el sitio.');
  for(const x of photos){
- let b=btn(tiles,'',()=>edit(x),'card'),img=add(b,'img');img.src=files.get(x.src)?.url||'../'+x.src;img.alt=x.title;img.draggable=false;img.loading='lazy';add(b,'span',x.title);if(x.star)add(b,'b','✳');
+ let b=btn(tiles,'',()=>edit(x),'card'),img=add(b,'img');img.src=files.get(x.src)?.url||'../'+x.src;const label=photoLabels(x);img.alt=label.full||'Foto';img.draggable=false;img.loading='lazy';add(b,'span',label.preview||'Sin título');if(x.star)add(b,'b','✳');
  b.draggable=true;b.ondragstart=()=>drag=x;b.ondragover=e=>e.preventDefault();b.ondrop=e=>{e.preventDefault();order(drag,x)};b.ondragend=()=>drag=null
  }
+}
+function photoLabels(x){
+ const album=data.albums.find(a=>a.id===x.album),group=album||data.series.find(s=>s.id===x.series);
+ const name=group?.name?.trim()||'',artist=x.artist?.trim()||name;
+ let title=x.title?.trim()||'';
+ const norm=t=>t.normalize('NFC').toLocaleLowerCase('es').replace(/\s+/g,' ').trim();
+ for(const prefix of [name,artist].filter(Boolean)){
+   if(norm(title)===norm(prefix))title='';
+   else if(norm(title.slice(0,prefix.length))===norm(prefix)&&/^\s*(?:[·•–—|:]|-\s)/.test(title.slice(prefix.length)))
+     title=title.slice(prefix.length).replace(/^\s*[·•–—|:-]\s*/,'').trim();
+ }
+ const parts=[artist,title,name,group?.info?.trim()].filter(Boolean);
+ const full=parts.filter((p,i)=>parts.findIndex(t=>norm(t)===norm(p))===i).join(' · ');
+ return {preview:artist||title,full};
 }
 function edit(x){
  fields.replaceChildren();const y=structuredClone(x),src=files.get(x.src)?.url||'../'+x.src;
  let row=add(fields,'div','','row');add(row,'h2','Editar foto');btn(row,'Cerrar ×',()=>modal.close(),'end');
  let pic=add(fields,'img');pic.id='pic';pic.src=src;
- const title=field(fields,'Título',x.title,v=>y.title=v||x.title);
+ const title=field(fields,'Título (opcional)',x.title||'',()=>{});
+ const artist=field(fields,'Artista en miniatura (opcional)',x.artist||'',()=>{});artist.placeholder='Nombre del recital o la serie';
  field(fields,'Mostrar en Selección',x.star,v=>y.star=v,'check');
  const choices=arr=>[['','Ninguno'],...arr.map(g=>[g.id,g.name])];
  field(fields,'Recital',x.album,v=>y.album=v,choices(data.albums));
@@ -132,7 +147,7 @@ function edit(x){
  row=add(fields,'div','','row');
  btn(row,'Guardar',()=>{
  if(!position.reportValidity())return;
- y.title=title.value.trim()||x.title;modal.close();change(()=>{
+ y.title=title.value.trim();if(artist.value.trim())y.artist=artist.value.trim();else delete y.artist;modal.close();change(()=>{
  for(let a of data.albums){if(a.cover===x.src)delete a.cover;if(cover.checked&&y.album===a.id)a.cover=x.src}
  Object.assign(x,y);let target=l[+position.value-1];if(target&&target!==x)move(x,target)
  })},'go');
@@ -152,7 +167,7 @@ upload.onchange=async()=>{
  canvas.width=Math.max(1,Math.round(bitmap.width*scale));canvas.height=Math.max(1,Math.round(bitmap.height*scale));canvas.getContext('2d').drawImage(bitmap,0,0,canvas.width,canvas.height);bitmap.close();
  const blob=await new Promise(r=>canvas.toBlob(r,'image/webp',.93));if(!blob||blob.type!=='image/webp')throw Error('No se pudo convertir la imagen.');
  let src='foto-'+uid()+'.webp';files.set(src,{blob,url:URL.createObjectURL(blob)});
- batch.push({src,ratio:canvas.width/canvas.height,title:file.name.replace(/\.[^.]+$/,''),star:key==='inicio',...(group()?{[data.albums.includes(group())?'album':'series']:key}:{})})
+ batch.push({src,ratio:canvas.width/canvas.height,title:'',star:key==='inicio',...(group()?{[data.albums.includes(group())?'album':'series']:key}:{})})
  }
  if(batch.length)change(()=>{if(replaceId){let {src,ratio}=batch[0];for(let a of data.albums)if(a.cover===replaceId.src)a.cover=src;Object.assign(replaceId,{src,ratio})}else data.items.push(...batch)})
  }catch(e){alert(e.message)}finally{lock(false);draw()}
