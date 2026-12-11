@@ -23,6 +23,20 @@ function el(tag,text,cls){let x=document.createElement(tag);x.textContent=text||
 function link(name,id){let a=el('a',name);a.href='#'+id;return a}
 $('.contact').href='https://www.instagram.com/'+data.ig+'/';
 if(data.items.some(x=>x.demo)) $('#demo').textContent='Imágenes de muestra generadas con IA';
+function photoLabels(x){
+ const album=data.albums.find(a=>a.id===x.album),group=album||data.series.find(s=>s.id===x.series);
+ const name=group?.name?.trim()||'',artist=x.artist?.trim()||name;
+ let title=x.title?.trim()||'';
+ const norm=t=>t.normalize('NFC').toLocaleLowerCase('es').replace(/\s+/g,' ').trim();
+ for(const prefix of [name,artist].filter(Boolean)){
+   if(norm(title)===norm(prefix))title='';
+   else if(norm(title.slice(0,prefix.length))===norm(prefix)&&/^\s*(?:[·•–—|:]|-\s)/.test(title.slice(prefix.length)))
+     title=title.slice(prefix.length).replace(/^\s*[·•–—|:-]\s*/,'').trim();
+ }
+ const parts=[artist,title,name,group?.info?.trim()].filter(Boolean);
+ const full=parts.filter((p,i)=>parts.findIndex(t=>norm(t)===norm(p))===i).join(' · ');
+ return {preview:artist||title,full};
+}
 function render(){
 let route=location.hash.slice(1)||'inicio',album=data.albums.find(a=>a.id===route),key=album?'recitales':route;
 let tabs=[['inicio','Selección'],['recitales','Recitales'],...data.series.map(s=>[s.id,s.name]),['videos','Videos']];if(!data.items.some(x=>x.video||x.yt))tabs.pop();
@@ -36,10 +50,10 @@ if(!archive)list.sort((x,y)=>(x.order?.[route]??1e8)-(y.order?.[route]??1e8));le
 modes.forEach((m,i)=>m.setAttribute('aria-pressed',i===+large));
 if(!list.length){main.append(el('p',key==='videos'?'Todavía no hay videos publicados.':'Todavía no hay fotos en esta sección.','empty'));return}
 let line,total=0;list.forEach((item,i)=>{
-let x=item.cover||item,b=archive?link('',item.id):el('button'),img=el('img'),title=archive?item.name:x.title;
+let x=item.cover||item,b=archive?link('',item.id):el('button'),img=el('img'),labels=photoLabels(x),title=archive?item.name:labels.preview;
 b.className='tile'+(archive||x.video||x.yt?' album':'');b.style.gridColumn='span '+(list.length-i===1&&i%3===0?12:list.length-i<=2&&list.length%3===2?6:archive?4:[5,3,4,3,5,4,4,3,5][i%9]);
-img.alt=title;img.loading=i<6?'eager':'lazy';img.src=x.src;b.append(img);
-let c=el('span',title,'caption');if(archive)c.append(el('small',item.info));if(x.yt||x.video)b.append(el('span','▶','play'));b.append(c);b.setAttribute('aria-label',title);
+img.alt=archive?title:labels.full||'Foto '+(i+1);img.loading=i<6?'eager':'lazy';img.src=x.src;b.append(img);
+let c=el('span',title,'caption');if(archive)c.append(el('small',item.info));if(x.yt||x.video)b.append(el('span','▶','play'));b.append(c);b.setAttribute('aria-label',img.alt);if(!title)c.hidden=true;
 if(!archive)b.onclick=()=>openAt(i);if(large)grid.append(b);else{
 if(!line||(archive?line.children.length>=3:total>=1.96)){line=el('div','','line');grid.append(line);total=0}
 let r=x.ratio||16/9;total+=r;b.style.setProperty('--ratio',r);img.style.aspectRatio=String(r);if(archive)img.style.aspectRatio='auto';line.append(b)}
@@ -71,9 +85,9 @@ function arrange(grid,album,key){
  })
 }
 matchMedia("(max-width:680px)").onchange=()=>render();
-function openAt(i){pos=(i+list.length)%list.length;let x=list[pos],a=data.albums.find(a=>a.id===x.album);
-let media=el(x.yt?'iframe':x.video?'video':'img');media.src=x.yt?'https://www.youtube-nocookie.com/embed/'+x.yt+'?autoplay=1':x.video||x.src;media.alt=media.title=x.title;media.allow='autoplay; fullscreen';media.controls=true;media.autoplay=true;stage.replaceChildren(media);
-$('#count').textContent=String(pos+1).padStart(2,'0')+' / '+String(list.length).padStart(2,'0');$('#label').textContent=[x.title,a?.name,a?.info].filter(Boolean).join(' · ');$('#next').hidden=$('#back').hidden=list.length<2;$('#expand').hidden=!viewer.requestFullscreen;if(!viewer.open)viewer.showModal()}
+function openAt(i){pos=(i+list.length)%list.length;let x=list[pos],labels=photoLabels(x);
+let media=el(x.yt?'iframe':x.video?'video':'img');media.src=x.yt?'https://www.youtube-nocookie.com/embed/'+x.yt+'?autoplay=1':x.video||x.src;media.alt=media.title=labels.full||'Foto '+(pos+1);media.allow='autoplay; fullscreen';media.controls=true;media.autoplay=true;stage.replaceChildren(media);
+$('#count').textContent=String(pos+1).padStart(2,'0')+' / '+String(list.length).padStart(2,'0');$('#label').textContent=labels.full;$('#next').hidden=$('#back').hidden=list.length<2;$('#expand').hidden=!viewer.requestFullscreen;if(!viewer.open)viewer.showModal()}
 $('#back').onclick=()=>openAt(pos-1);$('#next').onclick=()=>openAt(pos+1);$('#close').onclick=()=>viewer.close();$('#expand').onclick=()=>document.fullscreenElement?document.exitFullscreen():viewer.requestFullscreen();
 viewer.onclose=()=>{stage.replaceChildren();if(document.fullscreenElement)document.exitFullscreen()};
 viewer.onkeydown=e=>{if(e.key==='ArrowRight')openAt(pos+1);if(e.key==='ArrowLeft')openAt(pos-1)};
